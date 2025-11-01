@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LeetCode1", "LeetCode1\LeetCode1.csproj", "{EEF8F6A8-638E-4859-80C4-B4E7ED3FE246}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EEF8F6A8-638E-4859-80C4-B4E7ED3FE246}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EEF8F6A8-638E-4859-80C4-B4E7ED3FE246}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EEF8F6A8-638E-4859-80C4-B4E7ED3FE246}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EEF8F6A8-638E-4859-80C4-B4E7ED3FE246}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
